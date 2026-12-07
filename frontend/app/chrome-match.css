@@ -18,6 +18,8 @@ section.announce .announce-inner {
   align-items: center;
   justify-content: center;
   gap: 0.4rem;
+  box-sizing: border-box;
+  min-height: 74px;
   padding: 0.55rem 1rem 0.6rem;
 }
 
@@ -260,8 +262,10 @@ header.site-header .header-nav a:focus-visible span::after {
 }
 
 header.site-header .icon-btn {
+  flex: 0 0 auto;
   width: clamp(2.15rem, 1.85rem + 0.65vw, 2.85rem);
   height: clamp(2.15rem, 1.85rem + 0.65vw, 2.85rem);
+  min-width: clamp(2.15rem, 1.85rem + 0.65vw, 2.85rem);
   border: 1px solid transparent;
   border-radius: 999px;
   background: transparent;

@@ -54,8 +54,7 @@ export function IconChevron({ dir = "left" }) {
 function Badge({ name, children }) {
   return (
     <svg className="pay-icon" viewBox="0 0 38 24" width="38" height="24" role="img" aria-label={name}>
-      <title>{name}</title>
-      {children}
+      <g aria-hidden="true">{children}</g>
     </svg>
   );
 }
