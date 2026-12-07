@@ -10,7 +10,6 @@ import { CATALOG_SHOTS, PDP_ACCORDIONS, PDP_POINTS } from "../lib/site";
 import { money } from "../lib/money";
 import { IconBag } from "./Icons";
 import { useCart } from "./CartProvider";
-import "../app/pdp-match.css";
 
 const TIERS = [
   { qty: 1, title: "Buy 1 Bottle", subtitle: "Starter — try your signature scent" },

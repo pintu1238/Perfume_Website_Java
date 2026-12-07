@@ -1,4 +1,7 @@
 import "./globals.css";
+import "./chrome-match.css";
+import "./home-match.css";
+import "./pdp-match.css";
 import { Jost } from "next/font/google";
 import Providers from "../components/Providers";
 

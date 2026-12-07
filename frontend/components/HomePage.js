@@ -5,7 +5,6 @@ import { useEffect, useState } from "react";
 import { api } from "../lib/api";
 import { asFaqs, asProducts } from "../lib/normalize";
 import { ATELIER, DISCOVER, FEATURED_NOTES, HOME_EDITS, SALE_PICKS, VIDEOS } from "../lib/site";
-import "../app/home-match.css";
 import Accordion from "./Accordion";
 import Countdown from "./Countdown";
 import HScroll from "./HScroll";

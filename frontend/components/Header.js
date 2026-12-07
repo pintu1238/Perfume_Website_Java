@@ -8,7 +8,6 @@ import { money } from "../lib/money";
 import { MENU } from "../lib/site";
 import { useCart } from "./CartProvider";
 import { IconBag, IconMenu, IconSearch, IconUser } from "./Icons";
-import "../app/chrome-match.css";
 
 export default function Header() {
   const {

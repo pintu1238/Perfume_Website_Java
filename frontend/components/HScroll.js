@@ -10,10 +10,9 @@ export default function HScroll({ children, label = "items", className = "" }) {
     const el = ref.current;
     if (!el) return;
     const max = el.scrollWidth - el.clientWidth;
-    setEdges({
-      start: el.scrollLeft <= 2,
-      end: max <= 2 || el.scrollLeft >= max - 2,
-    });
+    const start = el.scrollLeft <= 2;
+    const end = max <= 2 || el.scrollLeft >= max - 2;
+    setEdges((prev) => (prev.start === start && prev.end === end ? prev : { start, end }));
   };
 
   useEffect(() => {
@@ -26,7 +25,7 @@ export default function HScroll({ children, label = "items", className = "" }) {
       el.removeEventListener("scroll", update);
       window.removeEventListener("resize", update);
     };
-  }, [children]);
+  });
 
   const scroll = (direction) => {
     const el = ref.current;
