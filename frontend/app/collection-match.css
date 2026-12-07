@@ -1,0 +1,332 @@
+.orv-collection {
+  background: #2a2a2a;
+  color: #fff;
+  padding: 0 0 clamp(4rem, 8vw, 6rem);
+}
+
+.orv-collection__hero {
+  height: clamp(180px, 22vw, 320px);
+  overflow: hidden;
+  background: #1c1c1c;
+}
+
+.orv-collection__hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.orv-collection__inner {
+  width: min(100% - clamp(2rem, 5vw, 6rem), 1680px);
+  margin-inline: auto;
+  padding-top: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.orv-collection__head {
+  text-align: center;
+  margin-bottom: clamp(1.25rem, 3vw, 2rem);
+}
+
+.orv-collection__head h1,
+.orv-collection__missing h1 {
+  margin: 0 0 1.25rem;
+  font-size: clamp(1.75rem, 4vw, 2.35rem);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #fff;
+}
+
+.orv-collection__head h1 {
+  text-transform: capitalize;
+}
+
+.orv-collection__desc {
+  max-width: 40rem;
+  margin: -0.35rem auto 0.7rem;
+  color: #e6e6e6;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.orv-collection__count {
+  margin: 0 0 1.25rem;
+  color: #a8a8a8;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.orv-collection__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.orv-collection__tool,
+.orv-collection .orv-collection__sort {
+  position: relative;
+  min-height: 2.5rem;
+  border: 1px solid #111;
+  border-radius: 4px;
+  background: #fff;
+  color: #111;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.orv-collection__tool {
+  padding: 0.65rem 1.35rem;
+}
+
+.orv-collection__tool[aria-expanded="true"] {
+  background: #111;
+  color: #fff;
+}
+
+.orv-collection .orv-collection__sort {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+  padding: 0;
+}
+
+.orv-collection .orv-collection__sort select {
+  -webkit-appearance: none;
+  appearance: none;
+  width: auto;
+  min-width: 20rem;
+  max-width: 100%;
+  min-height: 2.5rem;
+  margin: 0;
+  padding: 0 2.5rem 0 1.35rem;
+  border: 0;
+  border-radius: inherit;
+  background-color: #fff;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.25 6 6.25 11 1.25' fill='none' stroke='%23111' stroke-width='1.4'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1.05rem center;
+  background-size: 12px 8px;
+  color: #111;
+  font: inherit;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.orv-collection__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 1.25rem auto 0;
+  max-width: 52rem;
+  padding: 1rem;
+  border: 1px solid #d9d9d9;
+  border-radius: 4px;
+  background: #fff;
+  color: #111;
+  box-shadow: 0 0.75rem 2rem #0000001f;
+  text-align: left;
+}
+
+.orv-collection__filters[hidden] {
+  display: none;
+}
+
+.orv-collection__filter-group {
+  min-width: min(100%, 15rem);
+  flex: 1 1 15rem;
+  border: 1px solid #d9d9d9;
+  border-radius: 4px;
+  padding: 0.5rem 0.75rem;
+  background: #fff;
+}
+
+.orv-collection__filter-group summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: #111;
+  list-style: none;
+}
+
+.orv-collection__filter-group summary::-webkit-details-marker {
+  display: none;
+}
+
+.orv-collection__filter-group ul {
+  margin: 0.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.orv-collection__filter-group li + li {
+  margin-top: 0.35rem;
+}
+
+.orv-collection__filter-group button {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #111;
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+  text-align: left;
+  cursor: pointer;
+}
+
+.orv-collection__filter-group button[aria-current="true"] {
+  color: #c9ad72;
+}
+
+.orv-collection__check {
+  width: 0.9rem;
+  height: 0.9rem;
+  border: 1px solid #111;
+  border-radius: 2px;
+  display: inline-flex;
+  flex: 0 0 auto;
+}
+
+.orv-collection__filter-group button[aria-current="true"] .orv-collection__check {
+  background: #111;
+  box-shadow: inset 0 0 0 2px #fff;
+}
+
+.orv-collection__price-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+  margin-top: 0.75rem;
+}
+
+.orv-collection__price-form label {
+  display: grid;
+  gap: 0.25rem;
+  color: #555;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.orv-collection__price-form input {
+  width: 100%;
+  min-height: 2.25rem;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid #111;
+  border-radius: 0;
+  background: #fff;
+  color: #111;
+  font: inherit;
+  font-size: 0.9rem;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.orv-collection__price-form button {
+  grid-column: 1 / -1;
+  min-height: 2.25rem;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid #111;
+  background: #111;
+  color: #fff;
+  font: inherit;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-align: center;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.orv-collection__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: clamp(0.75rem, 2vw, 1.25rem);
+}
+
+.orv-collection__grid > * {
+  min-width: 0;
+  height: 100%;
+}
+
+.orv-collection__empty,
+.orv-collection__missing p {
+  margin: 2rem 0 0;
+  color: #a8a8a8;
+  text-align: center;
+}
+
+.orv-collection__missing {
+  min-height: 42vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.orv-collection__kicker {
+  margin: 0 0 0.5rem;
+  color: #c9ad72;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.orv-collection__missing .btn {
+  margin-top: 0.5rem;
+}
+
+.orv-collection .skel {
+  background: linear-gradient(90deg, #1c1c1c 0%, #333 50%, #1c1c1c 100%);
+  background-size: 200% 100%;
+}
+
+.orv-collection .skel-card {
+  min-height: 28rem;
+  height: 100%;
+}
+
+@media (min-width: 768px) {
+  .orv-collection__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1100px) {
+  .orv-collection__grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .orv-collection__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .orv-collection__toolbar,
+  .orv-collection .orv-collection__sort,
+  .orv-collection .orv-collection__sort select {
+    width: 100%;
+    min-width: 0;
+  }
+}
